@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MK Fuel & Mart | Fueling Your Journey. Serving Your Community.</title>
+  <meta name="description" content="MK Fuel & Mart at 929 Providence St, West Warwick, RI. Top Tier Fuel, U-Haul, Coffee & Drinks, Snacks, ATM Inside, and Propane Exchange. Open 7 days a week." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#hours" class="nav-link">Hours</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="https://share.google/tAcidW7lh85cTb27c" target="_blank" rel="noopener noreferrer" class="nav-cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Get Directions
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up">
+        <span class="pulse-dot"></span>
+        Open Now · West Warwick, RI
+      </div>
+      <p class="hero-address animate-fade-up delay-3">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        929 Providence St, West Warwick, RI
+      </p>
+      <div class="hero-ctas animate-fade-up delay-4">
+        <a href="https://share.google/tAcidW7lh85cTb27c" target="_blank" rel="noopener noreferrer" class="btn-primary" id="heroDirectionsBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9"/><path d="M9 21V12h6v9"/></svg>
+          Get Directions
+        </a>
+        <a href="#services" class="btn-secondary" id="heroServicesBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+          Our Services
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-arrow"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES STRIP ===== -->
+  <section class="services-strip" id="services" style="background:#F1FAEE">
+    <div class="strip-container">
+      <div class="strip-card" style="--i:0">
+        <div class="strip-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="8" width="32" height="44" rx="4" stroke="currentColor" stroke-width="3" fill="none"/>
+            <path d="M40 20 L56 14 L56 50 L40 44" stroke="currentColor" stroke-width="3" fill="none"/>
+            <rect x="14" y="28" width="20" height="16" rx="2" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <line x1="24" y1="14" x2="24" y2="24" stroke="currentColor" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <h3>Top Tier Fuel</h3>
+        <p>Premium quality gasoline for every vehicle</p>
+      </div>
+      <div class="strip-card" style="--i:1">
+        <div class="strip-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="24" width="40" height="22" rx="4" stroke="currentColor" stroke-width="3" fill="none"/>
+            <path d="M46 30 L58 30 L58 46 L46 46" stroke="currentColor" stroke-width="3" fill="none"/>
+            <circle cx="16" cy="50" r="6" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <circle cx="36" cy="50" r="6" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <line x1="6" y1="38" x2="46" y2="38" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>U-Haul</h3>
+        <p>Truck &amp; trailer rentals available</p>
+      </div>
+      <div class="strip-card" style="--i:2">
+        <div class="strip-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 20 Q14 36 20 48 Q22 52 32 52 Q42 52 44 48 Q50 36 48 20 Z" stroke="currentColor" stroke-width="3" fill="none"/>
+            <path d="M16 20 Q32 16 48 20" stroke="currentColor" stroke-width="3" fill="none"/>
+            <path d="M44 28 Q52 28 52 36 Q52 44 44 44" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <ellipse cx="32" cy="18" rx="16" ry="4" stroke="currentColor" stroke-width="2.5" fill="none"/>
+          </svg>
+        </div>
+        <h3>Coffee &amp; Drinks</h3>
+        <p>Fresh brewed coffee &amp; cold beverages</p>
+      </div>
+      <div class="strip-card" style="--i:3">
+        <div class="strip-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="28" width="44" height="28" rx="4" stroke="currentColor" stroke-width="3" fill="none"/>
+            <path d="M10 36 L54 36" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="18" y="14" width="10" height="14" rx="2" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <rect x="36" y="10" width="10" height="18" rx="2" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <line x1="22" y1="42" x2="22" y2="50" stroke="currentColor" stroke-width="2.5"/>
+            <line x1="32" y1="42" x2="32" y2="50" stroke="currentColor" stroke-width="2.5"/>
+            <line x1="42" y1="42" x2="42" y2="50" stroke="currentColor" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <h3>Snacks &amp; More</h3>
+        <p>Wide selection of snacks &amp; groceries</p>
+      </div>
+      <div class="strip-card" style="--i:4">
+        <div class="strip-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="12" width="48" height="40" rx="5" stroke="currentColor" stroke-width="3" fill="none"/>
+            <line x1="8" y1="24" x2="56" y2="24" stroke="currentColor" stroke-width="2.5"/>
+            <line x1="8" y1="38" x2="56" y2="38" stroke="currentColor" stroke-width="2.5"/>
+            <line x1="24" y1="24" x2="24" y2="52" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="30" y="28" width="18" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+            <rect x="30" y="42" width="18" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>ATM Inside</h3>
+        <p>Convenient cash access anytime</p>
+      </div>
+      <div class="strip-card" style="--i:5">
+        <div class="strip-icon">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="18" y="16" width="28" height="32" rx="6" stroke="currentColor" stroke-width="3" fill="none"/>
+            <rect x="24" y="8" width="16" height="10" rx="2" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <circle cx="32" cy="40" r="6" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <line x1="18" y1="36" x2="46" y2="36" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>Propane Exchange</h3>
+        <p>Convenient propane tank exchange available</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-image-wrap">
+        <div class="about-image-card">
+          <div class="about-img-overlay"></div>
+          <img src="hero.jpg?v=2" alt="MK Fuel & Mart gas station exterior" class="about-img" />
+          <div class="about-badge-float">
+            <span class="badge-num">24/7</span>
+            <span class="badge-label">Community<br/>Focused</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">Your Trusted <span class="highlight">Neighborhood</span> Station</h2>
+        <p class="about-desc">MK Fuel &amp; Mart has been proudly serving the West Warwick community, offering top-tier fuel, refreshing beverages, and essential services all under one roof.</p>
+        <p class="about-desc">We believe in making every stop convenient, quick, and friendly — because your time matters and your journey continues.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num">Top<br/>Tier</span>
+            <span class="stat-label">Fuel Quality</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">6+</span>
+            <span class="stat-label">Services Offered</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">7</span>
+            <span class="stat-label">Days a Week</span>
+          </div>
+        </div>
+        <a href="https://share.google/tAcidW7lh85cTb27c" target="_blank" rel="noopener noreferrer" class="btn-primary" id="aboutDirectionsBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Visit Us Today
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery" id="gallery" style="background:#F1FAEE">
+    <div class="gallery-container">
+      <div class="section-label center">Inside MK</div>
+      <h2 class="section-title center">Take a Look <span class="highlight">Around</span></h2>
+      <p class="section-sub">Fully stocked and ready for you.</p>
+      
+      <div class="gallery-grid">
+        <div class="gallery-card delay-1">
+          <img src="gallery-1.jpg" alt="MK Food Mart exterior" class="gallery-img" />
+        </div>
+        <div class="gallery-card delay-2">
+          <img src="gallery-2.jpg" alt="MK Food Mart interior snacks" class="gallery-img" />
+        </div>
+        <div class="gallery-card delay-3">
+          <img src="gallery-3.jpg" alt="MK Food Mart interior counter" class="gallery-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOURS ===== -->
+  <section class="hours" id="hours" style="background:#F1FAEE">
+    <div class="hours-container">
+      <div class="section-label center">Store Hours</div>
+      <h2 class="section-title center">We're Open <span class="highlight">Every Day</span></h2>
+      <p class="section-sub">Come visit us — we're here when you need us most.</p>
+      <div class="hours-grid">
+        <div class="hours-card" id="hours-mon">
+          <div class="day-name">Monday</div>
+          <div class="day-time">6:00 AM – 10:00 PM</div>
+          <div class="day-bar"><div class="day-bar-fill" style="--open:6;--close:22;"></div></div>
+        </div>
+        <div class="hours-card" id="hours-tue">
+          <div class="day-name">Tuesday</div>
+          <div class="day-time">6:00 AM – 10:00 PM</div>
+          <div class="day-bar"><div class="day-bar-fill" style="--open:6;--close:22;"></div></div>
+        </div>
+        <div class="hours-card" id="hours-wed">
+          <div class="day-name">Wednesday</div>
+          <div class="day-time">6:00 AM – 10:00 PM</div>
+          <div class="day-bar"><div class="day-bar-fill" style="--open:6;--close:22;"></div></div>
+        </div>
+        <div class="hours-card" id="hours-thu">
+          <div class="day-name">Thursday</div>
+          <div class="day-time">6:00 AM – 10:00 PM</div>
+          <div class="day-bar"><div class="day-bar-fill" style="--open:6;--close:22;"></div></div>
+        </div>
+        <div class="hours-card" id="hours-fri">
+          <div class="day-name">Friday</div>
+          <div class="day-time">6:00 AM – 10:00 PM</div>
+          <div class="day-bar"><div class="day-bar-fill" style="--open:6;--close:22;"></div></div>
+        </div>
+        <div class="hours-card" id="hours-sat">
+          <div class="day-name">Saturday</div>
+          <div class="day-time">6:00 AM – 10:00 PM</div>
+          <div class="day-bar"><div class="day-bar-fill" style="--open:6;--close:22;"></div></div>
+        </div>
+        <div class="hours-card" id="hours-sun">
+          <div class="day-name">Sunday</div>
+          <div class="day-time">7:00 AM – 9:00 PM</div>
+          <div class="day-bar"><div class="day-bar-fill" style="--open:7;--close:21;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCATION ===== -->
+  <section class="location" id="contact">
+    <div class="location-container">
+      <div class="location-info">
+        <div class="section-label">Find Us</div>
+        <h2 class="section-title">Visit <span class="highlight">MK Fuel &amp; Mart</span></h2>
+        <div class="contact-items">
+          <a href="https://share.google/tAcidW7lh85cTb27c" target="_blank" rel="noopener noreferrer" class="contact-item" id="locationMapBtn">
+            <div class="contact-icon red">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-text">
+              <span class="contact-label">Address</span>
+              <span class="contact-value">929 Providence St, West Warwick, RI</span>
+              <span class="contact-link-hint">Click to open in Google Maps →</span>
+            </div>
+          </a>
+          <a href="https://www.facebook.com/share/1AYAfCyKje/" target="_blank" rel="noopener noreferrer" class="contact-item" id="contactFacebookBtn">
+            <div class="contact-icon blue">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </div>
+            <div class="contact-text">
+              <span class="contact-label">Facebook</span>
+              <span class="contact-value">MK Fuel &amp; Mart</span>
+              <span class="contact-link-hint">Visit our Facebook page →</span>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/mkfuelmart?igsh=ZG84eW82N2I0bDF0" target="_blank" rel="noopener noreferrer" class="contact-item" id="contactInstagramBtn">
+            <div class="contact-icon pink">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div class="contact-text">
+              <span class="contact-label">Instagram</span>
+              <span class="contact-value">@mkfuelmart</span>
+              <span class="contact-link-hint">Follow us on Instagram →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="location-map-wrap">
+        <div class="map-card">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.0!2d-71.5140!3d41.7001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e44f5b0a2cd54b%3A0x7a7c3a6a2f6b4e5f!2s929+Providence+St%2C+West+Warwick%2C+RI+02893!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="MK Fuel & Mart Location Map"
+            id="locationIframe">
+          </iframe>
+          <a href="https://share.google/tAcidW7lh85cTb27c" target="_blank" rel="noopener noreferrer" class="map-overlay-btn" id="mapOverlayBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="brand-text">MK Fuel & Mart</span>
+        </div>
+        <p class="footer-tagline">Fueling Your Journey.<br/>Serving Your Community.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/share/1AYAfCyKje/" target="_blank" rel="noopener noreferrer" class="social-btn facebook" id="footerFacebookBtn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/mkfuelmart?igsh=ZG84eW82N2I0bDF0" target="_blank" rel="noopener noreferrer" class="social-btn instagram" id="footerInstagramBtn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://share.google/tAcidW7lh85cTb27c" target="_blank" rel="noopener noreferrer" class="social-btn location" id="footerLocationBtn" aria-label="Location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#hours">Store Hours</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact &amp; Location</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Top Tier Fuel</a></li>
+          <li><a href="#services">U-Haul Rentals</a></li>
+          <li><a href="#services">Coffee &amp; Drinks</a></li>
+          <li><a href="#services">Snacks &amp; More</a></li>
+          <li><a href="#services">ATM Inside</a></li>
+          <li><a href="#services">Propane Exchange</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Hours</h4>
+        <ul class="hours-list">
+          <li><span>Monday</span><span>6AM – 10PM</span></li>
+          <li><span>Tuesday</span><span>6AM – 10PM</span></li>
+          <li><span>Wednesday</span><span>6AM – 10PM</span></li>
+          <li><span>Thursday</span><span>6AM – 10PM</span></li>
+          <li><span>Friday</span><span>6AM – 10PM</span></li>
+          <li><span>Saturday</span><span>6AM – 10PM</span></li>
+          <li><span>Sunday</span><span>7AM – 9PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MK Fuel &amp; Mart. All rights reserved. · 929 Providence St, West Warwick, RI</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
